@@ -1,0 +1,143 @@
+* {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #7F7FD5, #86A8E7, #91EAE4);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      padding: 40px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 500px;
+      background: white;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    .header {
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+      padding: 25px;
+      color: white;
+      text-align: center;
+    }
+
+    .header h2 {
+      font-size: 1.6rem;
+      margin-bottom: 15px;
+    }
+
+    .input-area {
+      display: flex;
+      gap: 10px;
+    }
+
+    .header input {
+      flex: 1;
+      padding: 12px;
+      border: none;
+      border-radius: 10px;
+      font-size: 16px;
+      outline: none;
+    }
+
+    .addBtn {
+      background: white;
+      color: #2575fc;
+      padding: 12px 18px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .addBtn:hover {
+      background: #f0f0f0;
+      transform: scale(1.05);
+    }
+
+    ul {
+      list-style: none;
+      padding: 20px;
+      max-height: 400px;
+      overflow-y: auto;
+    }
+
+    ul li {
+      background: #f9f9f9;
+      margin-bottom: 12px;
+      padding: 14px 45px 14px 20px;
+      border-radius: 12px;
+      font-size: 16px;
+      color: #333;
+      position: relative;
+      cursor: pointer;
+      box-shadow: 0 3px 6px rgba(0,0,0,0.05);
+      transition: all 0.3s ease;
+      animation: slideIn 0.4s ease;
+    }
+
+    ul li:hover {
+      background: #eef5ff;
+      transform: translateX(5px);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    ul li.checked {
+      background: #d1f5d3;
+      color: #444;
+      text-decoration: line-through;
+      padding-left: 40px;
+    }
+
+    ul li.checked::before {
+      content: '✔';
+      position: absolute;
+      left: 15px;
+      color: green;
+      font-weight: bold;
+    }
+
+    .close {
+      position: absolute;
+      right: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: #999;
+      font-size: 20px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .close:hover {
+      color: red;
+      transform: translateY(-50%) scale(1.2);
+    }
+ 
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.95); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    @keyframes slideIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .fadeOut {
+      animation: fadeOut 0.4s forwards;
+    }
+
+    @keyframes fadeOut {
+      from { opacity: 1; transform: translateX(0); }
+      to { opacity: 0; transform: translateX(50px); }
+    }
